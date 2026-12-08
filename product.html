@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Preview Card Component</title>
+  
+  <!-- Google Fonts: Montserrat & Fraunces -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  
+  <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+  <main class="container">
+    <article class="product-card">
+      
+      <!-- Responsive Image Switching -->
+      <picture class="product-image">
+        <source media="(min-width: 640px)" srcset="./images/image-product-desktop.jpg">
+        <img src="./images/image-product-mobile.jpg" alt="Gabrielle Essence Eau De Parfum bottle surrounded by green leaves">
+      </picture>
+
+      <!-- Product Details -->
+      <div class="product-content">
+        <p class="category">Perfume</p>
+        <h1 class="title">Gabrielle Essence Eau De Parfum</h1>
+        <p class="description">
+          A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+          Perfumer-Creator for the House of CHANEL.
+        </p>
+
+        <div class="price-group">
+          <span class="current-price">$149.99</span>
+          <span class="original-price">$169.99</span>
+        </div>
+
+        <button class="add-to-cart-btn" type="button">
+          <img src="./images/icon-cart.svg" alt="" aria-hidden="true">
+          <span>Add to Cart</span>
+        </button>
+      </div>
+
+    </article>
+  </main>
+
+</body>
+</html>
